@@ -1,0 +1,29 @@
+onClick ={
+
+
+let Board = [
+    ['O','X','O'],
+    ['O','X','O'],
+    ['O','X','O'],
+];
+
+let player1 = 'X';
+let player2 = 'O';
+
+function setup () {
+    createCanvas(400, 400);
+}
+
+function draw( {
+    background(220);
+    for (let i = 0; i <3; i++){
+        for (;etj = 0; j++) {
+
+            let x = w * i;
+            let y = 
+            text(spot, x, y);
+        }
+    }
+
+})
+}
