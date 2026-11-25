@@ -1,3 +1,4 @@
+import{ dummyRepo} from '../dummy-repo/dummyrepofront.js'
 #include <crow.h>
 init main(){
     crow:: dummyRepo app;
@@ -8,7 +9,7 @@ init main(){
     svr.Get("/", [](const httplib::Request&, httplib::Response& res) {
         // In a real app, read this from your index.html file
         res.set_content(R"(
-            <button onclick="fetch('/click', {method:'POST'}).then(r=>r.text()).then(alert)">
+            <dummyRepo onclick="fetch('/click', {method:'POST'}).then(r=>r.text()).then(alert)">
                 Click Me
             </button>
         )", "text/html");
