@@ -1,42 +1,42 @@
-import "react-scripts" from 'package.json';
-import {dummyRepo} from '../dummy-repo/dummyrepofront.js'
- button = onClick ={
+const Board = [
+    ['O', 'X', 'O'],
+    ['O', 'X', 'O'],
+    ['O', 'X', 'O']
+];
 
+const player1 = 'X';
+const player2 = 'O';
 
-  Board = [
-    ['O','X','O'],
-    ['O','X','O'],
-    ['O','X','O']
-],
-
-players = {
-let player1, = 'X',
-let player2 = 'O'
-}
-function setup () {
+function setup() {
     createCanvas(400, 400);
 }
 
-function draw( {
+function draw() {
     background(220);
-    for (let i = 0; i <3; i++){
-        for (let j = 0; j = 3 ;j++) {
-        
-            let x = w * i;
-            let y = h *j;
-            let game = Board[i][j];
-            textSize(32);
-            nofill();
-            if (game == plaer1) {
-                line(x,y,w);
-                elif (game == player2) {
-                    line(x,y,x+w,x+h);
-                    line(x+w,y,x,y+h)
-                } 
+
+    const widthPerCell = width / 3;
+    const heightPerCell = height / 3;
+
+    for (let i = 0; i < 3; i++) {
+        for (let j = 0; j < 3; j++) {
+            const x = widthPerCell * i;
+            const y = heightPerCell * j;
+            const game = Board[j][i];
+
+            noFill();
+            rect(x, y, widthPerCell, heightPerCell);
+
+            if (game === player1) {
+                line(x + 20, y + 20, x + widthPerCell - 20, y + heightPerCell - 20);
+                line(x + widthPerCell - 20, y + 20, x + 20, y + heightPerCell - 20);
+            } else if (game === player2) {
+                ellipse(
+                    x + widthPerCell / 2,
+                    y + heightPerCell / 2,
+                    widthPerCell - 40,
+                    heightPerCell - 40
+                );
             }
-            text(game, x, y);
         }
     }
-
-})
 }
