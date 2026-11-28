@@ -39,4 +39,6 @@ function draw() {
             }
         }
     }
+
 }
+export default Board;

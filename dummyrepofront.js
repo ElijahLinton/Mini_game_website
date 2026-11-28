@@ -1,9 +1,17 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import 
+import { useState } from 'react';
+import './stylepage.css';
+ import {Board} from './tictack.js';
 function dummyRepo() {
-        <button id ="CsharpButton">
-      click me
-    </button>
+  const [showBoard, setShowBoard] = useState(false);
+
+  return (
+    <>
+      <button id="CsharpButton" onClick={() => setShowBoard(true)}>
+        click me
+      </button>
+      {showBoard && <Board />}
+    </>
+  );
 }
 
 
