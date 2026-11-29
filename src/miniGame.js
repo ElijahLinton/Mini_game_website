@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import './stylepage.css';
- import {Board} from './tictack.js';
+ import {Board} from './Board.js';
 function dummyRepo() {
   const [showBoard, setShowBoard] = useState(false);
 
