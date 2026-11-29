@@ -1,8 +1,14 @@
 import { useState } from 'react';
 import './stylepage.css';
- import {Board} from './Board.js';
-function dummyRepo() {
-  const [showBoard, setShowBoard] = useState(false);
+impoort React from 'react';
+ import {Board,draw} from './Board.js';
+
+function showBoard() => {
+    if (getElementById("CsharpButton").clicked) {
+      disoplay.draw
+    }
+  };
+
 
   return (
     <header className="minigame-header">
@@ -12,8 +18,8 @@ function dummyRepo() {
       {showBoard && <Board />}
     </header>
   );
-}
 
-localhost:3000
+
+
 
 export default dummyRepo;
