@@ -1,13 +1,13 @@
 import { useState } from 'react';
 import './stylepage.css';
-impoort React from 'react';
+import React from 'react';
  import {Board,draw} from './Board.js';
 
-function showBoard() => {
-    if (getElementById("CsharpButton").clicked) {
-      disoplay.draw
-    }
-  };
+function showBoard() {
+  if (getElementById("CsharpButton").clicked) {
+    display.draw;
+  }
+};
 
 
   return (
